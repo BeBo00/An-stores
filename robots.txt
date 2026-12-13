@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://an-stores.shop/sitemap.xml

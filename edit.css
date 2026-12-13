@@ -1,0 +1,257 @@
+body {
+    direction: ltr;
+    margin: 0;
+    background: linear-gradient(224deg, #a513d5d9, #fd67cfc7, #6687ff);
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    box-sizing: border-box;
+}
+
+.go-welcome-btn {
+    background-color: #2575fc;
+    text-decoration: none;
+    font-size: 20px;
+    width: 10rem;
+    font-weight: bold;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.logout-btn {
+    background-color: #2575fc;
+    text-decoration: none;
+    font-size: 20px;
+    width: 10rem;
+    font-weight: bold;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.hamburger {
+    display: none;
+}
+
+.form-section {
+    display: flex;
+    margin: 15px auto;
+    text-align: center;
+    justify-content: center;
+}
+
+#up-form {
+    display: grid;
+    text-align: start;
+    padding: 10px;
+}
+
+.navbar {
+    box-shadow: 0px 0px 10px black;
+    height: 50px;
+    background-color: white;
+    padding: 0px 17px;
+    border-radius: 15px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: start;
+    gap: 5px;
+}
+
+.login-box h2 {
+    color: white;
+    padding: 0px 5px;
+    text-align: center;
+    color: #2575fc;
+    font-size: 20px;
+    /* height: 18px; */
+    right: 10px;
+    display: flex;
+    position: relative;
+    justify-content: center;
+}
+
+.login-box {
+    width: 100%;
+    height: 50px;
+    background-color: white;
+    padding: 0px 17px;
+    border-radius: 15px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: start;
+    gap: 5px;
+}
+
+
+.links {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    height: 37px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.links a {
+    position: relative;
+    text-decoration: none;
+    padding: 0px 10px;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.links a::after {
+    transform: scaleX(0);
+    content: "";
+    position: absolute;
+    font-weight: bold;
+    transform-origin: left;
+    transition: transform 0.3s ease-in-out;
+    color: white;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background-color: white;
+}
+
+#up-btn {
+    background: #2575fc;
+    color: white;
+    border: none;
+    margin-top: 15px;
+    /* padding: 305px 0px; */
+    height: 37px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#up-btn:hover {
+    background: #6a11cb;
+}
+
+.links a:hover::after {
+    transform: scaleX(1);
+}
+
+.navbar img {
+    width: 60px;
+    height: 40px;
+    padding: 14px;
+    transition: transform 0.5s ease-in-out, box-shadow 0.7s ease-in-out;
+
+}
+
+.navbar img:hover {
+    transform: scale(1.1);
+}
+
+
+
+
+
+.form-container {
+    background: #ffffff14;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 18px 6px rgb(0 0 0 / 90%);
+    width: 350px;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+textarea {
+    text-align: center;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+form input {
+    padding: 6px;
+    border-radius: 6px;
+    height: 15px;
+    border: 1px solid #ccc;
+    outline: none;
+    text-align: center;
+    font-weight: bold;
+    transition: border 0.3s;
+}
+
+form input:focus {
+    border-color: #2575fc;
+}
+
+#myButton,
+#sign-btn {
+    background: #2575fc;
+    color: white;
+    border: none;
+    height: 37px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#save {
+    background: #2575fc;
+    color: white;
+    border: none;
+    height: 37px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+#save:hover {
+    background: #6a11cb;
+
+}
+
+#sign-btn:hover {
+    background: #6a11cb;
+}
+
+#myButton:hover {
+    background: #6a11cb;
+}
+
+.edit img {
+    border-radius: 9px;
+}
+
+.edit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0px;
+}
+
+form {
+    background: white;
+    box-shadow: -10px 14px 26px #000000, 10px 14px 26px royalblue;
+    border-radius: 12px;
+    width: 20rem;
+    margin: 10px;
+}

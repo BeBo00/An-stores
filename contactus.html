@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us</title>
+  <style>
+  /*icons*/
+
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-smoothing: antialiased;
+    display: inline-flex;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    top: 5px;
+}
+
+.fa-whatsapp {
+    color: #02ad02;
+    transition: transform 0.3s ease-in-out;
+    font-size: 50px;
+
+}
+
+.fa-whatsapp:hover {
+    transform: scale(1.1);
+}
+
+.fa-facebook {
+    color: blue;
+    transition: transform 0.3s ease-in-out;
+    font-size: 50px;
+
+}
+
+.fa-facebook:hover {
+    transform: scale(1.1);
+
+}
+
+
+.fa-instagram {
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: transform 0.3s ease-in-out;
+    font-size: 50px;
+
+}
+
+.fa-instagram:hover {
+    transform: scale(1.1);
+
+}
+
+/*icons end*/
+
+  .hamburger {
+    display: none;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+}
+
+  body {
+    direction: ltr;
+    margin: 0;
+    background: linear-gradient(224deg, #a513d5d9, #fd67cfc7, #6687ff);
+    /* background-size: cover; */
+    background-repeat: no-repeat;
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    height: 100vh;
+    box-sizing: border-box;
+    font-style: normal;
+
+
+}
+           .hamburger {
+        display: none;
+          }
+.navbar {
+    box-shadow: 0px 0px 10px black;
+    background-color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    align-content: stretch;
+    justify-content: flex-start;
+    z-index: 1;
+    height: 25px;
+    margin: 0 auto;
+    padding: 12px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.links {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    height: 37px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.links a {
+    position: relative;
+    text-decoration: none;
+    padding: 0px 10px;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.links a::after {
+    transform: scaleX(0);
+    content: "";
+    position: absolute;
+    font-weight: bold;
+    transform-origin: left;
+    transition: transform 0.3s ease-in-out;
+    color: white;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background-color: white;
+}
+
+
+.links a:hover::after {
+    transform: scaleX(1);
+}
+
+.navbar img {
+    width: 60px;
+    height: 40px;
+    transition: transform 0.5s ease-in-out, box-shadow 0.7s ease-in-out;
+
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+    margin: 50px auto;
+    font-size: 25px;
+    height: 400px;
+    text-align: center;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 20px #3C7AFF;
+    background-color: #FFFFFF61;
+    transform: scale(0.5);
+    transition: opacity 1.8s ease, transform 0.8s ease;
+    
+}
+.container.show{
+    opacity: 1;
+    transform: scale(1);
+}
+.navbar img:hover {
+    transform: scale(1.1);
+}
+
+#up-btn {
+    background: #2575fc;
+    color: white;
+    border: none;
+    margin-top: 15px;
+    /* padding: 305px 0px; */
+    height: 37px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#up-btn:hover {
+    background: #6a11cb;
+}
+
+.links a:hover::after {
+    transform: scaleX(1);
+}
+
+.navbar img {
+    width: 60px;
+    height: 40px;
+    padding: 14px;
+    transition: transform 0.5s ease-in-out, box-shadow 0.7s ease-in-out;
+
+}
+
+.navbar img:hover {
+    transform: scale(1.1);
+}
+
+
+.login-box {
+    box-shadow: 0px 0px 10px black;
+    width: 100%;
+    height: 50px;
+    background-color: white;
+    padding: 0px 17px;
+    border-radius: 15px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: start;
+    gap: 5px;
+}
+
+.login-box h2 {
+    color: white;
+    padding: 0px 5px;
+    text-align: center;
+    color: #2575fc;
+    font-size: 20px;
+    /* height: 18px; */
+    right: 10px;
+    display: flex;
+    position: relative;
+    justify-content: center;
+}
+
+.form-container {
+    background: #ffffff14;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 18px 6px rgb(0 0 0 / 90%);
+    width: 350px;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+form input {
+    padding: 10px;
+    /* margin-bottom: 15px; */
+    border-radius: 6px;
+    height: 15px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: border 0.3s;
+}
+
+form input:focus {
+    border-color: #2575fc;
+}
+
+#myButton,
+#sign-btn {
+    /* padding: 14px; */
+    background: #2575fc;
+    color: white;
+    border: none;
+    height: 37px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#sign-btn:hover {
+    background: #6a11cb;
+}
+
+#myButton:hover {
+    background: #6a11cb;
+}
+@media (max-width: 768px) {
+    .navbar {
+        justify-content: space-between;
+        padding: 0;
+        display: flex;
+        flex-direction: row;
+        margin: 0 auto;
+        direction: rtl;
+        height: 50px;
+
+    }
+    form input {
+        direction: ltr;
+        padding: 11px 0;
+        gap: 2px;
+        margin: 7px;
+        border-radius: 6px;
+        text-align: center;
+        height: 10px;
+        border: 1px solid #ccc;
+        outline: none;
+        transition: border 0.3s;
+    }
+
+    .links a {
+        font-size: 18px;
+        padding: 0 8px;
+    }
+
+    .section-two,
+    .section-three,
+    .section-four {
+        width: 95%;
+        height: auto;
+        padding: 30px 15px;
+        font-size: 20px;
+    }
+
+    .section-two h2,
+    .section-three h2,
+    .section-four h2 {
+        width: 40%;
+    }
+
+    .gallery img {
+        width: 45%;
+        height: auto;
+    }
+
+    .cards {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hamburger {
+        display: block;
+        padding: 10px;
+        color: black;
+    }
+
+    .links {
+        height: 0;
+        border-radius: 15px;
+        position: absolute;
+        top: 52px;
+        background: white;
+        width: 200px;
+        overflow: hidden;
+        right: 4px;
+        transition: height 0.5s ease;
+        z-index: 1;
+    }
+
+    .links a {
+        padding: 15px;
+        border-bottom: 1px solid #555;
+    }
+
+    /* عند الفتح */
+    .links.open {
+        display: grid;
+        height: 125px;
+        position: absolute;
+        width: 200px;
+        border-radius: 15px;
+        right: 4px;
+        top: 52px;
+        z-index: 1;
+    }
+
+
+
+    #myButton {
+        margin-bottom: 5px;
+    }
+
+    h1 {
+        font-size: 15px;
+        letter-spacing: 5px;
+        padding: 10px 0;
+    }
+
+    #sign-btn {
+
+        height: 30px;
+
+    }
+</style>
+  <!--Fonts and icons-->
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=call_log,code_blocks,home,info" />
+
+  <script src="https://kit.fontawesome.com/c32b384e3b.js" crossorigin="anonymous"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+  <!--End of fonts and icons-->
+</head>
+<body>
+  <div class="navbar">
+  
+    <div class="hamburger" id="hamburger">☰</div>
+            <a href="cart.html"><i class="fa fa-shopping-cart"></i><span id="cart-count">0</span></a>
+
+    <a href="index.html"><img src="logo.png" alt="logo"></a>
+
+    <nav class="links" id="navLinks">
+      <form action="login.php" method="POST">
+       <!-- <button id="myButton">Home</button>-->
+        <input type="email" name="email" placeholder="Email" autocomplete="on" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button id="sign-btn" type="submit">Login</button>
+        <!--<button id="myButton">sign-up</button> -->
+      </form>
+    </nav>
+  </div>
+<div class="container fade-element">Contact Us<div class="facebook">
+        <h1>FaceBook</h1>
+        <a href="https://wwww.facebook.com/bebo.n.william" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+
+    </div>
+    <div class="whatsapp">
+        <h1>WhatsApp</h1>
+             <a href="https://wa.me/201273792542" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+
+
+    </div>
+    <div class="instagram">
+        <h1>Instagram</h1>
+        <a href="https://www.instagram.com/abanoub.n.william?igsh=ZHVhdWJpajNvbG85" target="_blank"><i
+            class="fa-brands fa-instagram"></i></a>
+            </div>
+</div>
+  
+  
+  <script>
+document.documentElement.style.scrollBehavior = 'smooth';
+
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("navLinks");
+
+// عند الضغط على زر الهامبورجر
+hamburger.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+
+
+  if (navLinks.classList.contains("open")) {
+    hamburger.innerText = "✕";
+  }
+  else {
+    hamburger.innerText = "☰";
+  }
+});
+
+
+document.addEventListener("click", (e) => {
+
+  if (!navLinks.contains(e.target) && !hamburger.contains(e.target)) {
+
+    navLinks.classList.remove("open");
+    hamburger.innerText = ("☰");
+  }
+
+
+});
+
+
+const fadeElements = document.querySelectorAll('.fade-element');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+    else {
+      entry.target.classList.remove('show')
+    }
+  });
+});
+fadeElements.forEach(el => observer.observe(el));
+
+document.getElementById("myButton").addEventListener("click", function () {
+  window.location.href = "index.html";
+
+
+
+});
+</script>
+</body>
+
+</html>

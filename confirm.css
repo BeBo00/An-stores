@@ -1,0 +1,222 @@
+body {
+    direction: rtl;
+    margin: 0;
+    background: linear-gradient(224deg, #a513d5d9, #fd67cfc7, #6687ff);
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    box-sizing: border-box;
+    height: 100vh;
+}
+
+
+.hamburger {
+    display: none;
+    font-size: 28px;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+
+.navbar {
+    box-shadow: 0px 0px 10px black;
+    background-color: white;
+    text-align: center;
+    direction: ltr;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    align-content: stretch;
+    justify-content: flex-start;
+    z-index: 1;
+    height: 25px;
+    margin: 0 auto;
+    padding: 12px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.links {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    height: 37px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.links a {
+    position: relative;
+    text-decoration: none;
+    padding: 0px 10px;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.links a::after {
+    transform: scaleX(0);
+    content: "";
+    position: absolute;
+    font-weight: bold;
+    transform-origin: left;
+    transition: transform 0.3s ease-in-out;
+    color: white;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background-color: white;
+}
+
+
+.links a:hover::after {
+    transform: scaleX(1);
+}
+
+.navbar img {
+    width: 60px;
+    height: 40px;
+    transition: transform 0.5s ease-in-out, box-shadow 0.7s ease-in-out;
+
+}
+
+.navbar img:hover {
+    transform: scale(1.1);
+}
+
+#home,
+#sign-btn {
+    /* padding: 14px; */
+    background: #2575fc;
+    color: white;
+    border: none;
+    height: 37px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.paid {
+    direction: rtl;
+    display: flex;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 15px;
+    margin: 10px auto;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background: white;
+}
+form input {
+    padding: 10px;
+    /* margin-bottom: 15px; */
+    border-radius: 6px;
+    height: 15px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: border 0.3s;
+}
+h2 {
+    color: black;
+}
+
+p {
+    color: #000000;
+    border-radius: 10px;
+    padding: 2px 10px;
+    font-size: 18px;
+    box-shadow: 5px 6px 18px #003da5;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        justify-content: space-between;
+        padding: 0;
+        display: flex;
+        flex-direction: row;
+        margin: 0 auto;
+        direction: rtl;
+        height: 50px;
+
+    }
+
+    .links a {
+        font-size: 18px;
+        padding: 0 8px;
+    }
+
+
+    .hamburger {
+        display: block;
+        padding: 10px;
+        color: black;
+    }
+
+    .links {
+        height: 0;
+        border-radius: 15px;
+        position: absolute;
+        top: 52px;
+        background: white;
+        width: 200px;
+        overflow: hidden;
+        right: 4px;
+        transition: height 0.5s ease;
+        z-index: 1;
+    }
+
+    .links a {
+        padding: 15px;
+        border-bottom: 1px solid #555;
+    }
+
+    /* عند الفتح */
+    .links.open {
+        display: grid;
+        height: 140px;
+        position: absolute;
+        width: 200px;
+        border-radius: 15px;
+        right: 4px;
+        top: 52px;
+        z-index: 1;
+    }
+
+
+    form input {
+        direction: ltr;
+        padding: 11px 0;
+        gap: 2px;
+        margin: 7px;
+        border-radius: 6px;
+        text-align: center;
+        height: 10px;
+        border: 1px solid #ccc;
+        outline: none;
+        transition: border 0.3s;
+    }
+
+    #home {
+        margin-bottom: 5px;
+    }
+
+    #home,
+    #sign-btn {
+        /* padding: 14px; */
+        background: #2575fc;
+        color: white;
+        border: none;
+        height: 37px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+}
